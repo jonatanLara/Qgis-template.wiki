@@ -7,7 +7,7 @@ queremos obtener `[%"titulo"%]`. Está la podemos mandar a llamar en un elemento
 
 ### Hoja de estilos
 Para poderle estilos a los templates que generaremos en `html` y `qgis`, Es recomendable que nuestro estilo se escriba en la misma hoja
-debajo de los meta datos  dentro de una etiqueta `<style>`. Debemos tomar en cuenta que al diseñar nuestra plantilla debemos considerar el formato y el tamaño de la hoja donde queremos imprimir nuestros reportes. `Qgis` soporta `flexbox`, pero de preferencia debemos tomar en cuenta las medidas en `pixels` ya que no queremos que se desborde el diseño. 
+debajo de los meta datos  dentro de una etiqueta `<style>`. Debemos tomar en cuenta que al diseñar nuestra plantilla consideremos el formato y el tamaño de la hoja donde queremos imprimir nuestros reportes. `Qgis` soporta `flexbox`, pero de preferencia si utilizamos medidas en `pixels` así evitaríamos que nuestro diseño no encaje o se desborde
 
 ***
      `[% aggregate(layer:='listado_fotos',aggregate:='concatenate', expression:= '<div>'||`
